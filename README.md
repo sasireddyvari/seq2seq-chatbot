@@ -18,7 +18,7 @@ Conversation data → text preparation → encoder → decoder → response
 
 Illustrates sequence modeling and encoder-decoder architecture prior to modern LLM-based assistants.
 
-Historical experiment. Response quality has not been independently evaluated; not a production conversation service.
+Historical sequence-modeling experiment for conversational response generation.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ Historical experiment. Response quality has not been independently evaluated; no
 ## Installation and usage
 
 Review the notebook and script in an isolated compatible TensorFlow environment; check dataset paths and usage rights.
-
-## Testing and benchmarks
-
-Historical experiment. Response quality has not been independently evaluated; not a production conversation service.
-
-## License
-
-No explicit license file was identified in the repository root.
