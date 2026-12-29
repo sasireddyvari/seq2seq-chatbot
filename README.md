@@ -2,23 +2,16 @@
 
 TensorFlow sequence-to-sequence chatbot experiment using movie conversation data.
 
-**Status:** ML experiment.
+## Implemented capabilities
 
-## Problem and approach
-
-Illustrates sequence modeling and encoder-decoder architecture prior to modern LLM-based assistants.
+- Developed a TensorFlow encoder-decoder chatbot using movie conversation data.
+- Included notebook and Python script implementations.
 
 ## Architecture / workflow
 
 ```text
 Conversation data → text preparation → encoder → decoder → response
 ```
-
-## Advantages and trade-offs
-
-Illustrates sequence modeling and encoder-decoder architecture prior to modern LLM-based assistants.
-
-Historical sequence-modeling experiment for conversational response generation.
 
 ## Repository structure
 
