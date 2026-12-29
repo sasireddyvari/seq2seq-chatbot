@@ -1,8 +1,37 @@
-# Chatbot-Seq2Seq
-A Chatbot which is an application Deep Natural Language Processing built using tensorflow. 
+# Sequence-to-Sequence Chatbot
 
-The Natural Language Processing Models are not able to mimic the human brain, the End to End Deep Learning Models developed. Self Organizing Maps which is used for Feature Extraction, Deep Boltzmann Machines and variations, Auto Encoders are developed. A combination of NLP with Deep Learning Models like Auto Encoders gives good predictions. 
+TensorFlow sequence-to-sequence chatbot experiment using movie conversation data.
 
-As the sequence of info is discarded in the basic Bag of Words model, Seq2Seq models to mimic similar to human brain with enhancements like using LSTM's(to overcome Vanishing Gradient Descent), Encoders, Decoders, Transformers(Bert - Stack of Encoders Layers) are used. This is an instance of it. 
+**Status:** ML experiment.
 
-Happy Learning :)
+## Problem and approach
+
+Illustrates sequence modeling and encoder-decoder architecture prior to modern LLM-based assistants.
+
+## Architecture / workflow
+
+```text
+Conversation data → text preparation → encoder → decoder → response
+```
+
+## Advantages and trade-offs
+
+Illustrates sequence modeling and encoder-decoder architecture prior to modern LLM-based assistants.
+
+Historical experiment. Response quality has not been independently evaluated; not a production conversation service.
+
+## Repository structure
+
+`Chatbot_Seq2Seq.ipynb`, `chatbot.py`, `movie_conversations.txt`, `movie_conversations.zip`.
+
+## Installation and usage
+
+Review the notebook and script in an isolated compatible TensorFlow environment; check dataset paths and usage rights.
+
+## Testing and benchmarks
+
+Historical experiment. Response quality has not been independently evaluated; not a production conversation service.
+
+## License
+
+No explicit license file was identified in the repository root.
