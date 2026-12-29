@@ -5,9 +5,9 @@ TensorFlow sequence-to-sequence chatbot experiment using movie conversation data
 ## Implemented capabilities
 
 - Developed a TensorFlow encoder-decoder chatbot using movie conversation data.
-- Included notebook and Python script implementations.
+- Implemented the training and response workflow in notebooks and Python scripts.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Conversation data → text preparation → encoder → decoder → response
